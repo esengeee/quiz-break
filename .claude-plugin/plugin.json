@@ -1,0 +1,6 @@
+{
+  "name": "quiz-break",
+  "version": "0.1.0",
+  "description": "Shows a coding interview question in a side panel while Claude is busy",
+  "types": "./types/index.d.ts"
+}
