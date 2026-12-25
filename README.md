@@ -68,3 +68,7 @@ Copy a block in `hooks/questions.ts` and give it a new `id`.
 claude plugin validate .
 claude plugin test .
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
